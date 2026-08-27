@@ -1,6 +1,6 @@
 ---
 name: antfu
-description: "Anthony Fu's opinionated JS/TS tooling conventions for pnpm-based projects (ESLint, git hooks, catalogs, ni). UDL web uses npm — skip there."
+description: "Anthony Fu's opinionated JS/TS tooling conventions for pnpm-based projects (ESLint, git hooks, catalogs, ni). Requires pnpm as the package manager — skip for npm/yarn projects."
 ---
 
 # Anthony Fu's JavaScript/TypeScript Conventions

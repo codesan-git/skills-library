@@ -1,6 +1,6 @@
 ---
 name: nuxt
-description: "Nuxt full-stack framework guidance (SSR, auto-imports, file-based routing, server routes). Only for Nuxt projects — UDL web is a Vite+Vue SPA; skip."
+description: "Nuxt full-stack framework guidance (SSR, auto-imports, file-based routing, server routes). Only relevant when the project actually runs on Nuxt — skip for plain Vite+Vue SPAs."
 ---
 
 # Nuxt

@@ -1,6 +1,6 @@
 ---
-name: vue-testing-best-practices
-description: Vue testing guidance using Vitest, Vue Test Utils, component testing, mocking, and Playwright E2E.
+name: vue-testing
+description: Vue testing guidance using Vitest, Vue Test Utils, component testing, mocking, and Playwright E2E. Pairs with the "vitest" skill for generic runner/API details.
 ---
 
 # Vue Testing Best Practices

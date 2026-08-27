@@ -1,6 +1,6 @@
 ---
 name: tsdown
-description: "Bundle TS/JS libraries with tsdown, including declarations and multi-format builds. Only for projects building publishable npm libraries — UDL has none; skip."
+description: "Bundle TS/JS libraries with tsdown, including declarations and multi-format builds. Only relevant for projects building a publishable npm library — skip for apps that aren't published as packages."
 ---
 
 # tsdown - The Elegant Library Bundler

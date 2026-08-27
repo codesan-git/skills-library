@@ -1,6 +1,6 @@
 ---
 name: vitest
-description: "Vitest testing best practices (unit tests, mocking, coverage, fixtures, filtering). Only where vitest is installed — UDL web has no test runner yet; skip unless adding tests."
+description: "Vitest testing best practices (unit tests, mocking, coverage, fixtures, filtering). Only relevant where Vitest is installed as the test runner."
 ---
 
 # Vitest

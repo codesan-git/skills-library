@@ -1,5 +1,5 @@
 ---
-name: vue-router-best-practices
+name: vue-router
 description: Vue Router 4 patterns covering navigation guards, route params, and route lifecycle interactions.
 ---
 

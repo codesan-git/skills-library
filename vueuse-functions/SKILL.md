@@ -1,6 +1,6 @@
 ---
 name: vueuse-functions
-description: "Apply VueUse composables to build concise Vue/Nuxt features. Requires @vueuse/core installed — not installed in UDL web; skip there."
+description: "Apply VueUse composables to build concise Vue/Nuxt features. Requires @vueuse/core to be installed in the target project — skip if it isn't a dependency."
 ---
 
 # VueUse Functions

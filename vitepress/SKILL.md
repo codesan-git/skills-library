@@ -1,6 +1,6 @@
 ---
 name: vitepress
-description: "VitePress documentation site guidance for configuration, theming, and Markdown plus Vue content. Only for VitePress projects — none in UDL; skip."
+description: "VitePress documentation site guidance for configuration, theming, and Markdown plus Vue content. Only relevant for VitePress-based documentation sites."
 ---
 
 # VitePress

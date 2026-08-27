@@ -1,9 +1,9 @@
 ---
-name: vue-best-practices
-description: Vue.js best practices emphasizing Composition API with script setup and TypeScript.
+name: vue-architecture
+description: Vue.js component architecture workflow — when to split components, composables vs inline state, optional-feature triggers, and a pre-implementation self-check. Complements the "vue" skill (which covers syntax/API).
 ---
 
-# Vue Best Practices Workflow
+# Vue Architecture Workflow
 
 Use this skill as an instruction set. Follow the workflow in order unless the user explicitly asks for a different order.
 

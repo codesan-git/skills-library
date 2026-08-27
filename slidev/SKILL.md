@@ -1,6 +1,6 @@
 ---
 name: slidev
-description: "Create Slidev presentation decks with Markdown, Vue components, code highlighting, and animations. Only for slide-deck work — not part of UDL; skip."
+description: "Create Slidev presentation decks with Markdown, Vue components, code highlighting, and animations. Only relevant for slide-deck work."
 ---
 
 # Slidev - Presentation Slides for Developers

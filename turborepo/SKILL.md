@@ -1,6 +1,6 @@
 ---
 name: turborepo
-description: "Turborepo monorepo build pipelines (tasks, caching, filtering, CI, package boundaries). Only relevant when a repo has turbo.json — UDL has none; skip."
+description: "Turborepo monorepo build pipelines (tasks, caching, filtering, CI, package boundaries). Only relevant when the repo has a turbo.json — skip otherwise."
 ---
 
 # Turborepo Skill
